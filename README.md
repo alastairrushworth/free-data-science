@@ -292,6 +292,8 @@ broken link, please file an issue or submit a pull request.
   exercises**](https://sqlbolt.com/).
   - Learn SQL from the ground up through a series of short, interactive
     browser-based lessons.
+- 📝 [**Avoid double counting after a join** by Alfido Tech](https://www.alfidotech.com/blog/sql-sales-analysis.html).
+  - Reproduce inflated sales totals in SQLite and reconcile them by grouping line items per order.
 - 📚 / 🎓 [**SQLZoo: SQL Tutorial**](https://sqlzoo.net/). Wikibook with
   interactive exercises.
 - 📚 / 🎓 [**Select Star SQL** by Zi Chong

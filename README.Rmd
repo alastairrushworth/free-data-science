@@ -189,6 +189,8 @@ __Key to resource types__
 +  `r emo::ji('books')` / `r emo::ji('college')` [__The SQL Tutorial for Data Analysis__ by mode.com](https://mode.com/sql-tutorial/introduction-to-sql/).  Tutorials and interactive exercises teaching fundamentals of SQL.
 + `r emo::ji('college')` [__SQLBolt: Learn SQL with simple, interactive exercises__](https://sqlbolt.com/).
   + Learn SQL from the ground up through a series of short, interactive browser-based lessons.
++ `r emo::ji('memo')` [__Avoid double counting after a join__ by Alfido Tech](https://www.alfidotech.com/blog/sql-sales-analysis.html).
+  + Reproduce inflated sales totals in SQLite and reconcile them by grouping line items per order.
 + `r emo::ji('books')` / `r emo::ji('college')` [__SQLZoo: SQL Tutorial__](https://sqlzoo.net/).  Wikibook with interactive exercises.
 + `r emo::ji('books')` / `r emo::ji('college')` [__Select Star SQL__ by Zi Chong Kao](https://selectstarsql.com/).
   + Free, ad-free interactive book that teaches SQL through real-world datasets in the browser.
