@@ -292,6 +292,8 @@ broken link, please file an issue or submit a pull request.
   exercises**](https://sqlbolt.com/).
   - Learn SQL from the ground up through a series of short, interactive
     browser-based lessons.
+- 📝 [**SQL.sb: Practical SQL guides**](https://sql.sb/en/sql/).
+-   - Free SQL guides with interactive examples for topic-specific queries.
 - 📚 / 🎓 [**SQLZoo: SQL Tutorial**](https://sqlzoo.net/). Wikibook with
   interactive exercises.
 - 📚 / 🎓 [**Select Star SQL** by Zi Chong
